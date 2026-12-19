@@ -1,0 +1,324 @@
+{
+  "table2_cnn64_main": {
+    "Joint-CNN": {
+      "uci_har": {
+        "A_T": 91.447972,
+        "F_T": null
+      },
+      "wisdm": {
+        "A_T": 61.493634,
+        "F_T": null
+      },
+      "uwave": {
+        "A_T": 79.0625,
+        "F_T": null
+      },
+      "mean_A_T": 77.334702
+    },
+    "EWC": {
+      "uci_har": {
+        "A_T": 42.805064,
+        "F_T": 49.546795
+      },
+      "wisdm": {
+        "A_T": 35.337671,
+        "F_T": 57.256442
+      },
+      "uwave": {
+        "A_T": 22.851562,
+        "F_T": 30.625
+      },
+      "mean_A_T": 33.664766
+    },
+    "ER": {
+      "uci_har": {
+        "A_T": 73.500596,
+        "F_T": 21.252729
+      },
+      "wisdm": {
+        "A_T": 43.372676,
+        "F_T": 44.47803
+      },
+      "uwave": {
+        "A_T": 45.625,
+        "F_T": 35.572917
+      },
+      "mean_A_T": 54.166091
+    },
+    "PASS": {
+      "uci_har": {
+        "A_T": 40.531507,
+        "F_T": -3.348874
+      },
+      "wisdm": {
+        "A_T": 37.124687,
+        "F_T": 51.999596
+      },
+      "uwave": {
+        "A_T": 26.015625,
+        "F_T": 23.4375
+      },
+      "mean_A_T": 34.557273
+    },
+    "DT2W": {
+      "uci_har": {
+        "A_T": 48.364337,
+        "F_T": 45.656259
+      },
+      "wisdm": {
+        "A_T": 41.95473,
+        "F_T": 43.354687
+      },
+      "uwave": {
+        "A_T": 25.820312,
+        "F_T": 23.333333
+      },
+      "mean_A_T": 38.713126
+    },
+    "CMD-PCL": {
+      "uci_har": {
+        "A_T": 49.21114,
+        "F_T": 47.533354
+      },
+      "wisdm": {
+        "A_T": 43.633024,
+        "F_T": 41.164829
+      },
+      "uwave": {
+        "A_T": 28.671875,
+        "F_T": 26.979167
+      },
+      "mean_A_T": 40.505346
+    },
+    "FeTrIL": {
+      "uci_har": {
+        "A_T": 82.274619,
+        "F_T": 19.626265
+      },
+      "wisdm": {
+        "A_T": 51.281435,
+        "F_T": 35.389948
+      },
+      "uwave": {
+        "A_T": 59.726562,
+        "F_T": 19.635417
+      },
+      "mean_A_T": 64.427539
+    },
+    "FeCAM": {
+      "uci_har": {
+        "A_T": 77.276223,
+        "F_T": 3.944424
+      },
+      "wisdm": {
+        "A_T": 52.077138,
+        "F_T": 13.934778
+      },
+      "uwave": {
+        "A_T": 61.484375,
+        "F_T": 16.71875
+      },
+      "mean_A_T": 63.612579
+    },
+    "BARS": {
+      "uci_har": {
+        "A_T": 85.605221,
+        "F_T": 15.049761
+      },
+      "wisdm": {
+        "A_T": 59.261051,
+        "F_T": 26.551609
+      },
+      "uwave": {
+        "A_T": 58.320312,
+        "F_T": 24.21875
+      },
+      "mean_A_T": 67.728861
+    }
+  },
+  "table3_cfc_cwru": {
+    "FeTrIL": {
+      "CfC_uci_har": {
+        "A_T": 78.858894,
+        "F_T": 23.436678
+      },
+      "CfC_wisdm": {
+        "A_T": 50.136501,
+        "F_T": 29.884698
+      },
+      "CfC_uwave": {
+        "A_T": 47.65625,
+        "F_T": 23.75
+      },
+      "1D-CNN_cwru": {
+        "A_T": 77.770833,
+        "F_T": 19.114583
+      },
+      "CfC_cwru": {
+        "A_T": 67.1875,
+        "F_T": 16.614583
+      },
+      "mean_5cell": 64.321996
+    },
+    "FeCAM": {
+      "CfC_uci_har": {
+        "A_T": 74.470496,
+        "F_T": 7.40886
+      },
+      "CfC_wisdm": {
+        "A_T": 40.098953,
+        "F_T": 16.77924
+      },
+      "CfC_uwave": {
+        "A_T": 31.054688,
+        "F_T": 14.84375
+      },
+      "1D-CNN_cwru": {
+        "A_T": 77.479167,
+        "F_T": 9.557292
+      },
+      "CfC_cwru": {
+        "A_T": 54.958333,
+        "F_T": 17.786458
+      },
+      "mean_5cell": 55.612327
+    },
+    "Rigid": {
+      "CfC_uci_har": {
+        "A_T": 82.521083,
+        "F_T": 18.145715
+      },
+      "CfC_wisdm": {
+        "A_T": 58.192579,
+        "F_T": 28.362981
+      },
+      "CfC_uwave": {
+        "A_T": 51.328125,
+        "F_T": 24.791667
+      },
+      "1D-CNN_cwru": {
+        "A_T": 76.6875,
+        "F_T": 19.21875
+      },
+      "CfC_cwru": {
+        "A_T": 73.25,
+        "F_T": 20.15625
+      },
+      "mean_5cell": 68.395857
+    },
+    "BARS": {
+      "CfC_uci_har": {
+        "A_T": 82.500538,
+        "F_T": 16.989657
+      },
+      "CfC_wisdm": {
+        "A_T": 60.051313,
+        "F_T": 24.826255
+      },
+      "CfC_uwave": {
+        "A_T": 53.515625,
+        "F_T": 22.395833
+      },
+      "1D-CNN_cwru": {
+        "A_T": 77.3125,
+        "F_T": 17.682292
+      },
+      "CfC_cwru": {
+        "A_T": 75.083333,
+        "F_T": 17.630208
+      },
+      "mean_5cell": 69.692662
+    }
+  },
+  "table4_cnn64_ablation": {
+    "Neural-Rigid": {
+      "uci_har": 83.525546,
+      "wisdm": 54.215312,
+      "uwave": 60.273438,
+      "mean_A_T": 66.004765,
+      "mean_F_T": 23.83737
+    },
+    "Rigid": {
+      "uci_har": 84.173171,
+      "wisdm": 59.04494,
+      "uwave": 56.5625,
+      "mean_A_T": 66.593537,
+      "mean_F_T": 22.889601
+    },
+    "BARS (w/o bal.)": {
+      "uci_har": 85.469713,
+      "wisdm": 59.290469,
+      "uwave": 58.320312,
+      "mean_A_T": 67.693498,
+      "mean_F_T": 21.949299
+    },
+    "BARS": {
+      "uci_har": 85.605221,
+      "wisdm": 59.261051,
+      "uwave": 58.320312,
+      "mean_A_T": 67.728861,
+      "mean_F_T": 21.94004
+    }
+  },
+  "table5_efficiency_3ds": {
+    "EWC": {
+      "mean_A_T": 33.664766,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 841.59,
+      "infer_persistent_kib": 149.88,
+      "time_s": 3.585
+    },
+    "ER": {
+      "mean_A_T": 54.166091,
+      "raw_replay_kib": 358.12,
+      "train_persistent_kib": 508.01,
+      "infer_persistent_kib": 149.88,
+      "time_s": 2.8828
+    },
+    "PASS": {
+      "mean_A_T": 34.557273,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 302.41,
+      "infer_persistent_kib": 149.88,
+      "time_s": 5.2142
+    },
+    "DT2W": {
+      "mean_A_T": 38.713126,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 301.39,
+      "infer_persistent_kib": 149.88,
+      "time_s": 14.4581
+    },
+    "CMD-PCL": {
+      "mean_A_T": 40.505346,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 301.39,
+      "infer_persistent_kib": 149.88,
+      "time_s": 15.7238
+    },
+    "FeCAM": {
+      "mean_A_T": 63.612579,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 256.52,
+      "infer_persistent_kib": 256.52,
+      "time_s": 1.6767
+    },
+    "FeTrIL": {
+      "mean_A_T": 64.427539,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 151.5,
+      "infer_persistent_kib": 149.9,
+      "time_s": 1.6744
+    },
+    "BARS": {
+      "mean_A_T": 67.728861,
+      "raw_replay_kib": 0.0,
+      "train_persistent_kib": 153.9,
+      "infer_persistent_kib": 150.2,
+      "time_s": 1.6781,
+      "inc_fit_s": 0.0124,
+      "inc_stats_kib": 5.74
+    }
+  },
+  "cwru_joint_cnn_mean": 92.333333
+}

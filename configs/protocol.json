@@ -1,0 +1,454 @@
+{
+  "model_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66,
+    77,
+    88
+  ],
+  "order_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505,
+    606,
+    707,
+    808
+  ],
+  "classes_per_task": 2,
+  "hidden_dim": 64,
+  "descriptor_dim": 8,
+  "joint_dim": 72,
+  "class_orders": {
+    "uci_har": [
+      [
+        4,
+        1,
+        2,
+        5,
+        0,
+        3
+      ],
+      [
+        3,
+        5,
+        4,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        5,
+        2,
+        4,
+        1
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        3,
+        0
+      ],
+      [
+        5,
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      [
+        0,
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        5,
+        4,
+        0,
+        1
+      ]
+    ],
+    "wisdm": [
+      [
+        4,
+        1,
+        2,
+        5,
+        0,
+        3
+      ],
+      [
+        3,
+        5,
+        4,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        5,
+        2,
+        4,
+        1
+      ],
+      [
+        1,
+        2,
+        4,
+        5,
+        3,
+        0
+      ],
+      [
+        5,
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      [
+        0,
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        5,
+        4,
+        0,
+        1
+      ]
+    ],
+    "uwave": [
+      [
+        3,
+        4,
+        2,
+        7,
+        0,
+        5,
+        6,
+        1
+      ],
+      [
+        6,
+        5,
+        3,
+        7,
+        1,
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        1,
+        5,
+        6,
+        7,
+        2,
+        4,
+        3
+      ],
+      [
+        1,
+        3,
+        0,
+        4,
+        5,
+        2,
+        6,
+        7
+      ],
+      [
+        2,
+        7,
+        6,
+        5,
+        4,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        5,
+        3,
+        6,
+        7,
+        1,
+        4
+      ],
+      [
+        0,
+        4,
+        5,
+        2,
+        3,
+        6,
+        7,
+        1
+      ],
+      [
+        5,
+        3,
+        7,
+        2,
+        1,
+        6,
+        0,
+        4
+      ]
+    ],
+    "cwru": [
+      [
+        5,
+        7,
+        0,
+        1,
+        4,
+        9,
+        8,
+        3,
+        6,
+        2
+      ],
+      [
+        7,
+        3,
+        2,
+        0,
+        9,
+        5,
+        6,
+        8,
+        4,
+        1
+      ],
+      [
+        8,
+        6,
+        5,
+        4,
+        9,
+        7,
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        8,
+        7,
+        5,
+        6,
+        0,
+        2,
+        4,
+        3,
+        9
+      ],
+      [
+        6,
+        3,
+        2,
+        5,
+        1,
+        4,
+        8,
+        9,
+        0,
+        7
+      ],
+      [
+        3,
+        0,
+        7,
+        6,
+        5,
+        4,
+        1,
+        8,
+        9,
+        2
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        8,
+        2,
+        9,
+        7,
+        1,
+        0
+      ],
+      [
+        1,
+        4,
+        2,
+        3,
+        6,
+        0,
+        5,
+        7,
+        8,
+        9
+      ]
+    ]
+  },
+  "datasets": {
+    "uci_har": {
+      "n_classes": 6,
+      "n_tasks": 3,
+      "in_channels": 9,
+      "seq_len": 128,
+      "fs_hz": 50.0,
+      "batch_size": 128
+    },
+    "wisdm": {
+      "n_classes": 6,
+      "n_tasks": 3,
+      "in_channels": 3,
+      "seq_len": 128,
+      "fs_hz": 20.0,
+      "batch_size": 128
+    },
+    "uwave": {
+      "n_classes": 8,
+      "n_tasks": 4,
+      "in_channels": 3,
+      "seq_len": 315,
+      "fs_hz": null,
+      "batch_size": 128
+    },
+    "cwru": {
+      "n_classes": 10,
+      "n_tasks": 5,
+      "in_channels": 1,
+      "seq_len": 1024,
+      "fs_hz": 48000.0,
+      "batch_size": 64
+    }
+  },
+  "bars": {
+    "kappa": 5.0,
+    "clip": [
+      0.33,
+      3.0
+    ],
+    "eps_v": 0.001,
+    "gamma": 0.0003,
+    "use_balance": true,
+    "desc_clip": 6.0,
+    "desc_std_eps": 0.001,
+    "desc_extra_eps": 1e-06
+  },
+  "training_budget": {
+    "epochs": 12,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "reset_optimizer_per_task": true,
+    "val_select_datasets": [
+      "uci_har",
+      "wisdm",
+      "cwru"
+    ],
+    "full_epoch_datasets": [
+      "uwave"
+    ]
+  },
+  "baselines": {
+    "EWC": {
+      "lambda_impt": 10000.0,
+      "fisher_mode": "separate_minmax_normalized"
+    },
+    "ER": {
+      "exemplars_per_class": 20,
+      "sampling": "random_minibatch"
+    },
+    "PASS": {
+      "lambda_fkd": 10.0,
+      "lambda_proto": 10.0,
+      "rotations": 4,
+      "radius_ddof": 1
+    },
+    "DT2W": {
+      "lambda_fmap": 0.001,
+      "lambda_lwf": 10.0,
+      "lambda_proto": 10.0,
+      "sdtw_gamma": 1.0,
+      "sdtw_max_steps": 32,
+      "kd_temp": 2.0
+    },
+    "CMD-PCL": {
+      "lambda_fmap": 0.001,
+      "lambda_lwf": 10.0,
+      "lambda_proto": 10.0,
+      "lambda_pic": 0.1,
+      "sdtw_gamma": 1.0,
+      "sdtw_max_steps": 32,
+      "kd_temp": 2.0,
+      "pic_tau": 0.5
+    },
+    "FeTrIL": {
+      "ridge_lambda": 0.1
+    },
+    "FeCAM": {
+      "beta_cnn": 0.5,
+      "beta_cfc": 1.0,
+      "gamma": 1.0,
+      "norm_cov": true
+    },
+    "Joint-CNN": {
+      "epochs": 60,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "scheduler": "cosine",
+      "patience": 10,
+      "batch_size_default": 128,
+      "batch_size_uwave": 32
+    }
+  }
+}

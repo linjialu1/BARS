@@ -1,0 +1,28 @@
+# Datasets and generated artifacts
+data/
+outputs/
+*.pt
+*.pth
+*.npz
+*.npy
+*.mat
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

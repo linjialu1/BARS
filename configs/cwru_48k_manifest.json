@@ -1,0 +1,101 @@
+{
+  "dataset": "CWRU Drive End Bearing Fault Data (48 kHz)",
+  "fs_hz": 48000.0,
+  "window": 1024,
+  "n_train_per_class": 140,
+  "n_val_per_class": 30,
+  "n_test_per_class": 60,
+  "split_rule": "chronological non-overlapping 1024-sample windows from start of each *_DE_time channel",
+  "records": [
+    {
+      "label": 0,
+      "name": "D1_NC",
+      "filename": "97.mat",
+      "url": "https://engineering.case.edu/sites/default/files/97.mat",
+      "key": "X097_DE_time",
+      "sha256": "16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c",
+      "raw_length": 243938
+    },
+    {
+      "label": 1,
+      "name": "D1_IF007",
+      "filename": "109.mat",
+      "url": "https://engineering.case.edu/sites/default/files/109.mat",
+      "key": "X109_DE_time",
+      "sha256": "daddef5f784879becdf8fefbe2453f11c3cfc8d061a2a671da2f546d1bb48460",
+      "raw_length": 243938
+    },
+    {
+      "label": 2,
+      "name": "D1_OF007_6oclock",
+      "filename": "135.mat",
+      "url": "https://engineering.case.edu/sites/default/files/135.mat",
+      "key": "X135_DE_time",
+      "sha256": "5a1c3ceec1f2b58af9e01051e425aa9d31dd018f58a8d31cda25bbdb1ac6dca9",
+      "raw_length": 243538
+    },
+    {
+      "label": 3,
+      "name": "D1_BF007",
+      "filename": "122.mat",
+      "url": "https://engineering.case.edu/sites/default/files/122.mat",
+      "key": "X122_DE_time",
+      "sha256": "f392129bf3b43360b964d4e5b3479d0797d1647af8359934b0f56b9abab4739a",
+      "raw_length": 244739
+    },
+    {
+      "label": 4,
+      "name": "D2_IF021",
+      "filename": "214.mat",
+      "url": "https://engineering.case.edu/sites/default/files/214.mat",
+      "key": "X214_DE_time",
+      "sha256": "a8fe29f358b7f9c140f38e0cd7fbafdd7441c44e30a5b704ecb9be64cbb841ed",
+      "raw_length": 485063
+    },
+    {
+      "label": 5,
+      "name": "D2_OF021_6oclock",
+      "filename": "239.mat",
+      "url": "https://engineering.case.edu/sites/default/files/239.mat",
+      "key": "X239_DE_time",
+      "sha256": "4ba7dc55258359577a68f6de5c0ff6675776d2b2c30d691dd4d71640e34834af",
+      "raw_length": 489125
+    },
+    {
+      "label": 6,
+      "name": "D3_IF021",
+      "filename": "215.mat",
+      "url": "https://engineering.case.edu/sites/default/files/215.mat",
+      "key": "X215_DE_time",
+      "sha256": "1e3d65088782a29aa70004896db4b9836499dd12edd3c58fb496f4befca6f746",
+      "raw_length": 491446
+    },
+    {
+      "label": 7,
+      "name": "D3_OF021_6oclock",
+      "filename": "240.mat",
+      "url": "https://engineering.case.edu/sites/default/files/240.mat",
+      "key": "X240_DE_time",
+      "sha256": "c5d8b4db09880b660da88865fff0e81afef0f5ad68bdf0ad7b75c722ae3e7e1c",
+      "raw_length": 487964
+    },
+    {
+      "label": 8,
+      "name": "D4_IF014",
+      "filename": "177.mat",
+      "url": "https://engineering.case.edu/sites/default/files/177.mat",
+      "key": "X177_DE_time",
+      "sha256": "5cffc5aa2b1e5cc65a97ebcfaa369b886ad8db8b8840e0e0095e97b8b9be4c16",
+      "raw_length": 485063
+    },
+    {
+      "label": 9,
+      "name": "D4_OF014_6oclock",
+      "filename": "204.mat",
+      "url": "https://engineering.case.edu/sites/default/files/204.mat",
+      "key": "X204_DE_time",
+      "sha256": "f3b1736698a580c2ea44cce78045833a9e76476d9153da8af5275c2e30e38a10",
+      "raw_length": 488545
+    }
+  ]
+}
