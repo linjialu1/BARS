@@ -1,0 +1,248 @@
+{
+  "methods": [
+    "BARS",
+    "Shift",
+    "Multi"
+  ],
+  "gamma": 0.0003,
+  "kappa": 5,
+  "clip": [
+    0.33,
+    3.0
+  ],
+  "max_iter": 1000,
+  "patience": 100,
+  "replace_count": 1,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66,
+    77,
+    88
+  ],
+  "sweep": {
+    "gamma_grid": {
+      "1e-05": {
+        "per_cell": {
+          "CfC_uci_har": 81.00209761380532,
+          "CfC_wisdm_local_6class": 62.05329849614449,
+          "CfC_uwave": 59.375,
+          "1D-CNN_uci_har": 87.70128366272145,
+          "1D-CNN_wisdm_local_6class": 64.22652123499574,
+          "1D-CNN_uwave": 72.39583333333333,
+          "CfC_cwru": 78.04166666666667,
+          "1D-CNN_cwru": 79.29166666666667
+        },
+        "mean_8cell": 73.0109209592917
+      },
+      "0.0001": {
+        "per_cell": {
+          "CfC_uci_har": 83.69255073759604,
+          "CfC_wisdm_local_6class": 64.42948553027746,
+          "CfC_uwave": 60.416666666666664,
+          "1D-CNN_uci_har": 89.72924300896082,
+          "1D-CNN_wisdm_local_6class": 65.47003587844975,
+          "1D-CNN_uwave": 69.79166666666666,
+          "CfC_cwru": 78.125,
+          "1D-CNN_cwru": 79.66666666666666
+        },
+        "mean_8cell": 73.91516439441051
+      },
+      "0.0003": {
+        "per_cell": {
+          "CfC_uci_har": 85.1283834263404,
+          "CfC_wisdm_local_6class": 65.05776798465595,
+          "CfC_uwave": 61.45833333333333,
+          "1D-CNN_uci_har": 90.42030987225456,
+          "1D-CNN_wisdm_local_6class": 66.08412923799874,
+          "1D-CNN_uwave": 68.22916666666666,
+          "CfC_cwru": 77.54166666666667,
+          "1D-CNN_cwru": 79.83333333333334
+        },
+        "mean_8cell": 74.21913631515619
+      },
+      "0.001": {
+        "per_cell": {
+          "CfC_uci_har": 86.09125831207808,
+          "CfC_wisdm_local_6class": 65.4729069800996,
+          "CfC_uwave": 59.89583333333333,
+          "1D-CNN_uci_har": 90.2571633081221,
+          "1D-CNN_wisdm_local_6class": 66.61700381411202,
+          "1D-CNN_uwave": 65.625,
+          "CfC_cwru": 75.625,
+          "1D-CNN_cwru": 80.16666666666666
+        },
+        "mean_8cell": 73.71885405180149
+      },
+      "0.003": {
+        "per_cell": {
+          "CfC_uci_har": 85.70279108790135,
+          "CfC_wisdm_local_6class": 65.84043908334151,
+          "CfC_uwave": 57.8125,
+          "1D-CNN_uci_har": 89.75758946105323,
+          "1D-CNN_wisdm_local_6class": 66.9577063581821,
+          "1D-CNN_uwave": 60.9375,
+          "CfC_cwru": 73.66666666666667,
+          "1D-CNN_cwru": 79.29166666666667
+        },
+        "mean_8cell": 72.49585741547644
+      },
+      "0.01": {
+        "per_cell": {
+          "CfC_uci_har": 84.23541514396689,
+          "CfC_wisdm_local_6class": 65.49778162340047,
+          "CfC_uwave": 53.64583333333333,
+          "1D-CNN_uci_har": 88.0029061754551,
+          "1D-CNN_wisdm_local_6class": 66.61252597100238,
+          "1D-CNN_uwave": 58.85416666666666,
+          "CfC_cwru": 71.41666666666666,
+          "1D-CNN_cwru": 77.54166666666667
+        },
+        "mean_8cell": 70.72587028089477
+      },
+      "0.03": {
+        "per_cell": {
+          "CfC_uci_har": 82.24564440648604,
+          "CfC_wisdm_local_6class": 65.78991988541765,
+          "CfC_uwave": 50.52083333333333,
+          "1D-CNN_uci_har": 85.78448318942557,
+          "1D-CNN_wisdm_local_6class": 67.06930712500608,
+          "1D-CNN_uwave": 56.24999999999999,
+          "CfC_cwru": 68.95833333333334,
+          "1D-CNN_cwru": 76.0
+        },
+        "mean_8cell": 69.07731515912525
+      },
+      "0.1": {
+        "per_cell": {
+          "CfC_uci_har": 80.21087545405716,
+          "CfC_wisdm_local_6class": 65.65014512535456,
+          "CfC_uwave": 44.791666666666664,
+          "1D-CNN_uci_har": 83.01380064135664,
+          "1D-CNN_wisdm_local_6class": 66.62886015361744,
+          "1D-CNN_uwave": 51.041666666666664,
+          "CfC_cwru": 66.875,
+          "1D-CNN_cwru": 73.25
+        },
+        "mean_8cell": 66.4327518384649
+      }
+    },
+    "fecam_val_sel": {
+      "CfC_uci_har": {
+        "FeCAM-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 82.15851747168216
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 85.0078915894729
+        }
+      },
+      "CfC_wisdm_local_6class": {
+        "FeCAM-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 49.367376479240946
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 1.0,
+          "gamma": 2.0,
+          "norm_cov": true,
+          "val_macro": 67.11193488308608
+        }
+      },
+      "CfC_uwave": {
+        "FeCAM-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 48.4375
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 54.166666666666664
+        }
+      },
+      "1D-CNN_uci_har": {
+        "FeCAM-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 86.1165894850825
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 88.23002934805483
+        }
+      },
+      "1D-CNN_wisdm_local_6class": {
+        "FeCAM-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 61.90232579228952
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.5,
+          "norm_cov": true,
+          "val_macro": 67.7276347856349
+        }
+      },
+      "1D-CNN_uwave": {
+        "FeCAM-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.5,
+          "norm_cov": true,
+          "val_macro": 72.39583333333333
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 1.0,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 65.625
+        }
+      },
+      "CfC_cwru": {
+        "FeCAM-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 60.0
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 73.41666666666667
+        }
+      },
+      "1D-CNN_cwru": {
+        "FeCAM-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 80.66666666666666
+        },
+        "FeCAM-Joint-Official-Val": {
+          "beta": 0.5,
+          "gamma": 0.01,
+          "norm_cov": false,
+          "val_macro": 81.79166666666667
+        }
+      }
+    }
+  }
+}
