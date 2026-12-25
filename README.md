@@ -1,6 +1,6 @@
 # BARS
 
-PyTorch code for **Bounded Anisotropic Replay with Shrinkage for Exemplar-Free Time-Series Class-Incremental Learning** (Guihao Qiu and Wenru Lin, Minjiang University).
+PyTorch code for **Coordinate Scaling and Feature Pairing in Exemplar-Free Class-Incremental Learning for Sensor Signals** (Guihao Qiu, Wenru Lin, Yong Lin, Yuxiang Zheng, and Tanfei Qu, Minjiang University).
 
 BARS works in a frozen joint space made of 64-D mean-pooled temporal embeddings (1D-CNN or CfC) and 8-D physical descriptors. It stores only the centroid, diagonal variance, and sample count per class, shrinks variances toward the cross-class pooled estimate (`kappa = 5`), rescales centered source-class residuals coordinate-wise within `[0.33, 3.0]`, and fits an inverse-frequency weighted closed-form Ridge classifier (`gamma = 3e-4`).
 
@@ -30,7 +30,7 @@ Fixed split indices and subject lists are in `configs/splits/*.json`. Seeds, cla
 ## Usage
 
 ```bash
-# Print Tables 2-8 and Appendix C summaries from results/
+# Print Tables 3-9 and Appendix C summaries from results/
 python scripts/print_paper_tables.py
 
 # Run frozen-space benchmarks (BARS, Rigid, Neural-Rigid, FeTrIL, FeCAM, Diag-GNB, Diag-Gauss, BARS-Perm, Oracle-72D)
@@ -55,7 +55,7 @@ pytest -v
 
 ## Main Results
 
-Primary 64-D mean-pooled 1D-CNN benchmarks (`n = 8` paired streams per unit, Table 2 and Table 6):
+Primary 64-D mean-pooled 1D-CNN benchmarks (`n = 8` paired streams per unit, Table 3 and Table 7):
 
 | Method | UCI-HAR `A_T / F_T` | WISDM-6 `A_T / F_T` | UWave `A_T / F_T` | Mean `A_T` | Train KiB | Time (s) |
 |---|---:|---:|---:|---:|---:|---:|
@@ -69,14 +69,14 @@ Primary 64-D mean-pooled 1D-CNN benchmarks (`n = 8` paired streams per unit, Tab
 | FeCAM (fixed) | 77.3 / 3.9 | 52.1 / 13.9 | **61.5** / 16.7 | 63.6 | 256.5 | 1.68 |
 | **BARS** | **85.6** / 15.0 | **59.3** / 26.6 | 58.3 / 24.2 | **67.7** | 153.9 | 1.68 |
 
-With per-unit validation tuning on the three 1D-CNN primary benchmarks (Appendix C.1), BARS averages `68.83%` macro accuracy compared with `68.39%` for expanded 64-D FeCAM and `66.93%` for expanded 72-D FeCAM. Across all eight benchmark-backbone units, BARS improves over `Rigid-Bal` by `+1.21 pp` on average, beats `BARS-Perm` by `+2.37 pp`, and outperforms the controlled `FeTrIL++ Shift` variant by `+1.05 pp` while reducing mean per-stream replay and fitting time from `81.27 ms` to `11.18 ms`. On 48 kHz CWRU with CfC, BARS reaches `75.1%` macro accuracy (vs. `73.2%` Rigid, `67.2%` FeTrIL, `55.0%` FeCAM) and cuts missed faults from `0.79%` (`Rigid-Bal`) to `0.32%`.
+With per-unit validation tuning on the three 1D-CNN primary benchmarks (Appendix C.1), BARS averages `68.83%` macro accuracy compared with `68.39%` for expanded 64-D FeCAM and `66.93%` for expanded 72-D FeCAM. Across all eight benchmark-backbone units, BARS improves over class-weighted rigid translation (`Rigid-Bal`) by `+1.21 pp` on average, beats column permutation (Shuffled columns, archived key `BARS-Perm`) by `+2.37 pp`, and outperforms the controlled `FeTrIL++ Shift` variant by `+1.05 pp` while reducing mean per-stream replay and fitting time from `81.27 ms` to `11.18 ms` on precomputed features at equal replay counts (excluding feature extraction). On 48 kHz CWRU with CfC, BARS reaches `75.1%` macro accuracy (vs. `73.2%` Rigid, `67.2%` FeTrIL, `55.0%` FeCAM) and cuts missed faults from `0.79%` (`Rigid-Bal`) to `0.32%`.
 
 ## Code Layout
 
 - `bars/`: encoder backbones, BARS replay and Ridge head, baselines, dataset loaders, 8-D physical descriptors, and evaluation metrics.
 - `configs/`: experimental protocol, controlled comparison grid, CWRU file manifest, and fixed split indices in `splits/`.
 - `scripts/`: CLI scripts for running benchmarks, controlled comparisons, dispersion summaries, and printing paper tables.
-- `results/`: per-stream CSV/JSON logs and `controlled/` outputs corresponding to Tables 2-8 and the appendices.
+- `results/`: per-stream CSV/JSON logs and `controlled/` outputs corresponding to Tables 3-9 and the appendices.
 - `tests/`: synthetic unit tests.
 
 ## License
